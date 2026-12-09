@@ -1,0 +1,7 @@
+# Graphify ignore patterns
+Laporan/
+node_modules/
+.next/
+.git/
+.taste-skill/
+public/
